@@ -1,4 +1,4 @@
-# Penetration Test Report – target.com
+# Penetration Test Report
 
 Penetration test performed in **Black Box** mode, as part of an internship at **NetworkWalks**.
 
@@ -9,7 +9,7 @@ Penetration test performed in **Black Box** mode, as part of an internship at **
 - **Target**: target.com
 - **Test type**: Black Box
 - **Authorized scope**: target.com domain (web only)
-- **Performed by**: *(your name / NetworkWalks internship)*
+- **Performed by**: *Aurelia BONOU*
 
 ## 2. Methodology
 
@@ -165,6 +165,4 @@ This exploitation chain illustrates how a single technical flaw, combined with b
 
 Given the sensitivity of the data involved (health data, staff personal data, financial information), **immediate remediation** is recommended, prioritizing the SQL injection (finding 4.1) and the removal of the `/old/` directory from the public environment (finding 4.3) above all other corrective actions. A follow-up retest is advised once the fixes have been applied, to confirm their effectiveness.
 
-## Confidentiality
 
-⚠️ **This repository must remain private.** It documents real vulnerabilities, some of them critical, discovered on a production system hosting health data and personal data. Do not make this repository public, even after remediation, without the explicit agreement of the client and the internship supervisor.
